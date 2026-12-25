@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+/*
+ * 집사 디자인 토큰 — "현장 도면" 톤.
+ * 따뜻한 종이(paper) 위에 먹색 잉크(ink), 원목(oak) 강조, IoT·전기는 청록(volt), 경고는 벽돌(brick).
+ * 작은 글자에 쓰는 ink-3·oak-ink·volt-ink는 paper·surface 위에서 4.5:1 이상.
+ */
+@theme {
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, monospace;
+
+  --color-paper: #f4f1ea;
+  --color-surface: #fffdf8;
+  --color-sunken: #ebe6db;
+  --color-ink: #1f2a2e;
+  --color-ink-2: #3d4a4f;
+  --color-ink-3: #5b666a;
+  --color-line: #d6cfc1;
+  --color-line-soft: #e6e0d4;
+  --color-oak: #e0a458;
+  --color-oak-soft: #f6e4c8;
+  --color-oak-ink: #8a5a17;
+  --color-volt: #1fa39a;
+  --color-volt-soft: #d3efec;
+  --color-volt-ink: #0f6e68;
+  --color-brick: #c2462e;
+  --color-brick-soft: #f8ddd6;
+  --color-leaf: #4f8a3c;
+  --color-leaf-soft: #dcebd3;
+  --color-blueprint: #2f5d8a;
+
+  --shadow-card: 0 0 0 1px rgb(31 42 46 / 0.06), 0 1px 2px rgb(31 42 46 / 0.05), 0 10px 24px -16px rgb(31 42 46 / 0.3);
+  --shadow-pop: 0 0 0 1px rgb(31 42 46 / 0.08), 0 18px 40px -18px rgb(31 42 46 / 0.45);
+}
+
+@layer base {
+  html {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    font-feature-settings: "tnum" 1;
+  }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+  }
+  ::selection {
+    background: var(--color-oak-soft);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-volt);
+    outline-offset: 2px;
+  }
+  button {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+}
+
+/* 도면 격자 배경 */
+.bg-grid {
+  background-color: var(--color-surface);
+  background-image:
+    linear-gradient(to right, rgb(47 93 138 / 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(47 93 138 / 0.07) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

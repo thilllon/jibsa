@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#2F5D8A" stroke-opacity=".08"/></pattern></defs>
+<rect width="1200" height="630" fill="#F4F1EA"/><rect width="1200" height="630" fill="url(#g)"/>
+<g font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" fill="#1F2A2E">
+<rect x="72" y="76" width="56" height="56" rx="13" fill="#1F2A2E"/><path d="M84.5 103 100 90l15.5 13v17a2 2 0 0 1-2 2h-27a2 2 0 0 1-2-2z" fill="none" stroke="#F4F1EA" stroke-width="3.5" stroke-linejoin="round"/><circle cx="100" cy="109" r="4.5" fill="#E0A458"/>
+<text x="144" y="116" font-size="34" font-weight="800">집사</text><text x="222" y="116" font-size="20" fill="#5B666A" font-family="ui-monospace, Menlo, monospace">jibsa</text>
+<text x="72" y="236" font-size="58" font-weight="800" letter-spacing="-1.5">사진으로 읽고,</text>
+<text x="72" y="310" font-size="58" font-weight="800" letter-spacing="-1.5">구석구석 고르고,</text>
+<rect x="72" y="350" width="282" height="26" fill="#F6E4C8"/>
+<text x="72" y="384" font-size="58" font-weight="800" letter-spacing="-1.5">집을 똑똑하게.</text>
+<text x="72" y="452" font-size="23" fill="#3D4A4F">사진 → 평면도 → 자리별 제품 → IoT → 견적·공정표</text>
+</g>
+<g font-family="ui-monospace, Menlo, monospace" font-size="17" fill="#5B666A"><text x="72" y="556">오픈소스 · MIT</text><text x="232" y="556">로컬 우선</text><text x="352" y="556">인테리어 + IoT 플래너</text></g>
+<path d="M72 520H560" stroke="#D6CFC1" stroke-width="1.5"/>
+<rect x="626" y="78" width="562" height="472" rx="16" fill="#FFFDF8" stroke="#D6CFC1"/>
+<rect x="795.2" y="295.2" width="220.0" height="167.2" fill="#F6E4C8" opacity=".6"/>
+<rect x="650.0" y="462.4" width="528.0" height="52.8" fill="#EBE6DB"/>
+<g fill="none" stroke="#1F2A2E" stroke-linejoin="round">
+<rect x="650.0" y="128.0" width="528.0" height="387.2" stroke-width="4.8"/>
+<rect x="650.0" y="128.0" width="132.0" height="167.2" stroke-width="2.1"/>
+<rect x="782.0" y="128.0" width="88.0" height="96.8" stroke-width="2.1"/>
+<rect x="870.0" y="128.0" width="70.4" height="88.0" stroke-width="2.1"/>
+<rect x="940.4" y="128.0" width="123.2" height="167.2" stroke-width="2.1"/>
+<rect x="1063.6" y="128.0" width="114.4" height="88.0" stroke-width="2.1"/>
+<rect x="1063.6" y="216.0" width="114.4" height="79.2" stroke-width="2.1"/>
+<rect x="782.0" y="224.8" width="158.4" height="70.4" stroke-width="2.1"/>
+<rect x="650.0" y="295.2" width="145.2" height="167.2" stroke-width="2.1"/>
+<rect x="795.2" y="295.2" width="220.0" height="167.2" stroke-width="2.1"/>
+<rect x="1015.2" y="295.2" width="162.8" height="167.2" stroke-width="2.1"/>
+<rect x="650.0" y="462.4" width="528.0" height="52.8" stroke-width="2.1"/>
+</g>
+<g stroke="#1FA39A" stroke-width="1.4" opacity=".55">
+<path d="M861.2 260.0L905.2 145.6"/>
+<path d="M861.2 260.0L870.0 374.4"/>
+<path d="M861.2 260.0L1096.6 449.2"/>
+<path d="M861.2 260.0L826.0 202.8"/>
+<path d="M861.2 260.0L764.4 317.2"/>
+<path d="M861.2 260.0L1002.0 273.2"/>
+<path d="M861.2 260.0L1156.0 317.2"/>
+</g>
+<circle cx="861.2" cy="260.0" r="90" fill="none" stroke="#1FA39A" stroke-width="1.5" opacity="0.45"/>
+<circle cx="861.2" cy="260.0" r="150" fill="none" stroke="#1FA39A" stroke-width="1.5" opacity="0.25"/>
+<circle cx="905.2" cy="431.6" r="8.5" fill="#FFFDF8" stroke="#E0A458" stroke-width="2.9"/><circle cx="905.2" cy="431.6" r="2.8" fill="#8A5A17"/>
+<circle cx="905.2" cy="312.8" r="8.5" fill="#FFFDF8" stroke="#E0A458" stroke-width="2.9"/><circle cx="905.2" cy="312.8" r="2.8" fill="#8A5A17"/>
+<circle cx="1096.6" cy="343.6" r="8.5" fill="#FFFDF8" stroke="#E0A458" stroke-width="2.9"/><circle cx="1096.6" cy="343.6" r="2.8" fill="#8A5A17"/>
+<circle cx="722.6" cy="427.2" r="8.5" fill="#FFFDF8" stroke="#E0A458" stroke-width="2.9"/><circle cx="722.6" cy="427.2" r="2.8" fill="#8A5A17"/>
+<circle cx="1002.0" cy="176.4" r="8.5" fill="#FFFDF8" stroke="#E0A458" stroke-width="2.9"/><circle cx="1002.0" cy="176.4" r="2.8" fill="#8A5A17"/>
+<circle cx="716.0" cy="167.6" r="8.5" fill="#FFFDF8" stroke="#E0A458" stroke-width="2.9"/><circle cx="716.0" cy="167.6" r="2.8" fill="#8A5A17"/>
+<circle cx="1083.4" cy="275.4" r="8.5" fill="#FFFDF8" stroke="#E0A458" stroke-width="2.9"/><circle cx="1083.4" cy="275.4" r="2.8" fill="#8A5A17"/>
+<circle cx="905.2" cy="145.6" r="8" fill="#1FA39A" stroke="#FFFDF8" stroke-width="2.4"/>
+<circle cx="870.0" cy="374.4" r="8" fill="#1FA39A" stroke="#FFFDF8" stroke-width="2.4"/>
+<circle cx="1096.6" cy="449.2" r="8" fill="#1FA39A" stroke="#FFFDF8" stroke-width="2.4"/>
+<circle cx="826.0" cy="202.8" r="8" fill="#1FA39A" stroke="#FFFDF8" stroke-width="2.4"/>
+<circle cx="764.4" cy="317.2" r="8" fill="#1FA39A" stroke="#FFFDF8" stroke-width="2.4"/>
+<circle cx="1002.0" cy="273.2" r="8" fill="#1FA39A" stroke="#FFFDF8" stroke-width="2.4"/>
+<circle cx="1156.0" cy="317.2" r="8" fill="#1FA39A" stroke="#FFFDF8" stroke-width="2.4"/>
+<rect x="849.7" y="248.5" width="23.0" height="23.0" rx="6" fill="#1F2A2E"/><circle cx="861.2" cy="260.0" r="4" fill="#1FA39A"/>
+<g stroke="#2F5D8A" stroke-width="1.2"><path d="M640.0 104.2H1192.0M640.0 98.2v12M1192.0 98.2v12"/></g>
+<text x="914.0" y="109.1" text-anchor="middle" font-size="12" fill="#2F5D8A" font-family="ui-monospace, Menlo, monospace">12,000</text>
+<text x="1178.0" y="530.0" text-anchor="end" font-size="13" fill="#5B666A" font-family="ui-monospace, Menlo, monospace">A-101 · 평면도 · 전용 84㎡</text>
+</svg>

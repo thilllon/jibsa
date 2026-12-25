@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200" role="img" aria-label="아이방 데모 일러스트 (실제 사진 아님)">
+<title>아이방 — 데모 일러스트 (실제 사진이 아니에요)</title>
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe3f2"/><stop offset="1" stop-color="#f3f0e6"/></linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff6dc" stop-opacity="0.9"/><stop offset="1" stop-color="#fff6dc" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1600" height="1200" fill="#efebe3"/>
+<polygon points="-2810,-1205 4410,-1205 1201.1,399.4 398.9,399.4" fill="#f6f3ee" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round" />
+<polygon points="-2810,3165 4410,3165 1201.1,885 398.9,885" fill="#dcc8aa" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round" />
+<polygon points="-2810,3165 398.9,885 398.9,399.4 -2810,-1205" fill="#e5e0d9" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round" />
+<polygon points="4410,3165 1201.1,885 1201.1,399.4 4410,-1205" fill="#ded9d2" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round" />
+<polygon points="398.9,885 1201.1,885 1201.1,399.4 398.9,399.4" fill="#f1ece4" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round" />
+<line x1="-2430" y1="3165" x2="441.1" y2="885" stroke="#000" stroke-opacity="0.06" stroke-width="2"/>
+<line x1="-2050" y1="3165" x2="483.3" y2="885" stroke="#000" stroke-opacity="0.06" stroke-width="2"/>
+<line x1="-1670" y1="3165" x2="525.6" y2="885" stroke="#000" stroke-opacity="0.06" stroke-width="2"/>
+<line x1="-1290" y1="3165" x2="567.8" y2="885" stroke="#000" stroke-opacity="0.06" stroke-width="2"/>
+<line x1="-910" y1="3165" x2="610" y2="885" stroke="#000" stroke-opacity="0.06" stroke-width="2"/>
+<line x1="-530" y1="3165" x2="652.2" y2="885" stroke="#000" stroke-opacity="0.06" stroke-width="2"/>
+<line x1="-150" y1="3165" x2="694.4" y2="885" stroke="#000" stroke-opacity="0.06" stroke-width="2"/>
+<line x1="230" y1="3165" x2="736.7" y2="885" stroke="#000" stroke-opacity="0.06" stroke-width="2"/>
+<line x1="610" y1="3165" x2="778.9" y2="885" stroke="#000" stroke-opacity="0.06" stroke-width="2"/>
+<line x1="990" y1="3165" x2="821.1" y2="885" stroke="#000" stroke-opacity="0.06" stroke-width="2"/>
+<line x1="1370" y1="3165" x2="863.3" y2="885" stroke="#000" stroke-opacity="0.06" stroke-width="2"/>
+<line x1="1750" y1="3165" x2="905.6" y2="885" stroke="#000" stroke-opacity="0.06" stroke-width="2"/>
+<line x1="2130" y1="3165" x2="947.8" y2="885" stroke="#000" stroke-opacity="0.06" stroke-width="2"/>
+<line x1="2510" y1="3165" x2="990" y2="885" stroke="#000" stroke-opacity="0.06" stroke-width="2"/>
+<line x1="2890" y1="3165" x2="1032.2" y2="885" stroke="#000" stroke-opacity="0.06" stroke-width="2"/>
+<line x1="3270" y1="3165" x2="1074.4" y2="885" stroke="#000" stroke-opacity="0.06" stroke-width="2"/>
+<line x1="3650" y1="3165" x2="1116.7" y2="885" stroke="#000" stroke-opacity="0.06" stroke-width="2"/>
+<line x1="4030" y1="3165" x2="1158.9" y2="885" stroke="#000" stroke-opacity="0.06" stroke-width="2"/>
+<polygon points="398.9,885 1201.1,885 1201.1,868.1 398.9,868.1" fill="#cdc9c2" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round" />
+<polygon points="672.3,861.4 988.5,861.4 932.7,784.1 710.1,784.1" fill="#d8e2d4" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round" />
+<polygon points="672.3,873.6 988.5,873.6 988.5,861.4 672.3,861.4" fill="#cfdccb" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round" />
+<ellipse cx="800" cy="235.7" rx="374.2" ry="140.3" fill="url(#glow)"/>
+<ellipse cx="800" cy="229.7" rx="155.9" ry="43.7" fill="#fffdf6" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1342.9,1163.7 1325.5,1145.7 1325.5,862.8 1342.9,871.4" fill="#bfb39e" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round" />
+<polygon points="1342.9,871.4 1576.7,871.4 1551.9,862.8 1325.5,862.8" fill="#e0d4c1" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round" />
+<polygon points="1342.9,1163.7 1576.7,1163.7 1576.7,871.4 1342.9,871.4" fill="#d9cbb3" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round" />
+<polygon points="1340.4,874.4 1124.3,764.7 1124.3,757.1 1340.4,861.8" fill="#d2cabc" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round" />
+<polygon points="1340.4,861.8 1593.8,861.8 1276.3,757.1 1124.3,757.1" fill="#f2ebdd" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round" />
+<polygon points="1340.4,874.4 1593.8,874.4 1593.8,861.8 1340.4,861.8" fill="#efe6d6" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round" />
+<polygon points="577.9,1044.2 1120.8,1044.2 938.4,791.6 704.2,791.6" fill="#f7f2e7" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round" />
+<polygon points="577.9,1142.9 1120.8,1142.9 1120.8,1044.2 577.9,1044.2" fill="#f5efe2" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round" />
+<polygon points="1610.7,296 1306.7,410 1306.7,315 1610.7,144" fill="#d9d8d5" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round" />
+<polygon points="1610.7,296 1752.5,296 1395.3,410 1306.7,410" fill="#c6c5c2" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round" />
+<polygon points="1610.7,296 1752.5,296 1752.5,144 1610.7,144" fill="#f7f6f2" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round" />
+<polygon points="545,1161.1 1157,1161.1 948.2,832.9 694.2,832.9" fill="#d2b392" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round" />
+<polygon points="545,1288.6 1157,1288.6 1157,1161.1 545,1161.1" fill="#c8a27a" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round" />
+<polygon points="-1233.8,2087.9 347.3,931.2 347.3,411.8 -1233.8,-245.6" fill="#fbfaf7" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round" />
+<polygon points="-1125.3,1968 341.6,925.7 341.6,419 -1125.3,-160" fill="url(#sky)" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round" />
+<polygon points="51.8,1131.6 67,1120.8 67,310.7 51.8,304.7" fill="#fbfaf7" stroke="#3d3a33" stroke-opacity="0.22" stroke-width="2" stroke-linejoin="round" />
+<g font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+  <rect x="32" y="1112" width="338" height="56" rx="28" fill="#1f1d1a" fill-opacity="0.78"/>
+  <text x="60" y="1149" font-size="26" fill="#fff" font-weight="600">데모 일러스트 · 아이방</text>
+  <text x="1560" y="1152" font-size="22" fill="#1f1d1a" fill-opacity="0.55" text-anchor="end">실제 사진이 아니에요</text>
+</g>
+</svg>

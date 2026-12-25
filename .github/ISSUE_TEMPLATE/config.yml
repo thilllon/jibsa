@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 보안 문제 제보 (비공개)
+    url: https://github.com/thilllon/jibsa/security/advisories/new
+    about: API 키 노출, 개인정보 유출 같은 보안 문제는 공개 이슈 대신 여기로 알려 주세요.
+  - name: 사용 안내 문서
+    url: https://jibsa-home.vercel.app/#/docs
+    about: 사용법은 먼저 문서에서 찾아보세요.

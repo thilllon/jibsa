@@ -1,0 +1,43 @@
+name: 제품 데이터 추가·수정
+description: 기본 카탈로그에 제품을 더하거나 사양을 고쳐 주세요.
+labels: [catalog]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        사양은 제조사 공식 사양서 기준으로 적어 주세요. 특정 판매처 홍보 목적의 추가는 받지 않아요.
+  - type: input
+    id: product
+    attributes:
+      label: 제품 (브랜드, 모델명)
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 출처 URL (제조사 사양서)
+    validations:
+      required: true
+  - type: input
+    id: checked
+    attributes:
+      label: 확인한 날짜
+      placeholder: 예) 2026-12-26
+    validations:
+      required: true
+  - type: textarea
+    id: spec
+    attributes:
+      label: 사양
+      description: IoT 기기라면 통신 방식(transports), Matter 인증 여부, 역할(허브·보더 라우터 등), 중성선 필요 여부, 전원, 로컬 제어 여부를 꼭 적어 주세요.
+      placeholder: |
+        transports: [thread]
+        matter: true
+        role: endpoint
+        needsNeutral: false
+        power: battery
+        localControl: true
+        dims (cm): 8 x 8 x 2
+        price (원, 참고): 39000
+    validations:
+      required: true
